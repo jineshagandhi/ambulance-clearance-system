@@ -1,0 +1,9 @@
+# YOLOv8 dataset config: UA-DETRAC + ambulance images (merged by merge_ambulance.py)
+# No `path:` key on purpose, so ultralytics resolves the paths below relative to
+# THIS file's folder, whatever the current working directory is.
+
+train: UA-DETRAC-DATASET.yolov8/train/images
+val:   UA-DETRAC-DATASET.yolov8/valid/images
+
+nc: 5
+names: ['bus', 'car', 'truck', 'van', 'ambulance']

@@ -1,0 +1,225 @@
+{
+  "plain, mirror aug, hidden 128": {
+    "args": [
+      "--no-residual",
+      "--augment",
+      "mirror",
+      "--hidden",
+      "128"
+    ],
+    "cv_pooled": {
+      "windows": 4538,
+      "bilstm": {
+        "ade": 11.4803,
+        "fde": 22.2632
+      },
+      "constant_velocity": {
+        "ade": 9.4589,
+        "fde": 20.4324
+      },
+      "tracks": 88,
+      "ci95_track_bootstrap": {
+        "bilstm_ade": [
+          9.119,
+          14.573
+        ],
+        "constant_velocity_ade": [
+          7.571,
+          12.366
+        ],
+        "ade_difference": [
+          0.622,
+          3.572
+        ],
+        "bilstm_fde": [
+          17.718,
+          28.101
+        ],
+        "constant_velocity_fde": [
+          16.466,
+          26.246
+        ],
+        "fde_difference": [
+          -1.367,
+          4.957
+        ]
+      }
+    },
+    "final_val": {
+      "windows": 703,
+      "bilstm": {
+        "ade": 4.5418,
+        "fde": 8.8393
+      },
+      "constant_velocity": {
+        "ade": 8.1638,
+        "fde": 18.0005
+      }
+    }
+  },
+  "residual, rotate aug, hidden 32": {
+    "args": [
+      "--hidden",
+      "32"
+    ],
+    "cv_pooled": {
+      "windows": 4538,
+      "bilstm": {
+        "ade": 8.9935,
+        "fde": 18.717
+      },
+      "constant_velocity": {
+        "ade": 9.4589,
+        "fde": 20.4324
+      },
+      "tracks": 88,
+      "ci95_track_bootstrap": {
+        "bilstm_ade": [
+          7.295,
+          11.771
+        ],
+        "constant_velocity_ade": [
+          7.571,
+          12.366
+        ],
+        "ade_difference": [
+          -1.389,
+          0.247
+        ],
+        "bilstm_fde": [
+          15.218,
+          24.012
+        ],
+        "constant_velocity_fde": [
+          16.466,
+          26.246
+        ],
+        "fde_difference": [
+          -4.019,
+          0.051
+        ]
+      }
+    },
+    "final_val": {
+      "windows": 703,
+      "bilstm": {
+        "ade": 6.3618,
+        "fde": 13.6949
+      },
+      "constant_velocity": {
+        "ade": 8.1638,
+        "fde": 18.0005
+      }
+    }
+  },
+  "residual, rotate aug, hidden 64 (shipped)": {
+    "args": [
+      "--hidden",
+      "64"
+    ],
+    "cv_pooled": {
+      "windows": 4538,
+      "bilstm": {
+        "ade": 8.6478,
+        "fde": 17.6881
+      },
+      "constant_velocity": {
+        "ade": 9.4589,
+        "fde": 20.4324
+      },
+      "tracks": 88,
+      "ci95_track_bootstrap": {
+        "bilstm_ade": [
+          6.97,
+          11.33
+        ],
+        "constant_velocity_ade": [
+          7.571,
+          12.366
+        ],
+        "ade_difference": [
+          -1.554,
+          -0.21
+        ],
+        "bilstm_fde": [
+          14.323,
+          22.925
+        ],
+        "constant_velocity_fde": [
+          16.466,
+          26.246
+        ],
+        "fde_difference": [
+          -4.809,
+          -1.152
+        ]
+      }
+    },
+    "final_val": {
+      "windows": 703,
+      "bilstm": {
+        "ade": 6.4206,
+        "fde": 13.3606
+      },
+      "constant_velocity": {
+        "ade": 8.1638,
+        "fde": 18.0005
+      }
+    }
+  },
+  "residual, rotate aug, hidden 128": {
+    "args": [
+      "--hidden",
+      "128"
+    ],
+    "cv_pooled": {
+      "windows": 4538,
+      "bilstm": {
+        "ade": 9.5914,
+        "fde": 20.2907
+      },
+      "constant_velocity": {
+        "ade": 9.4589,
+        "fde": 20.4324
+      },
+      "tracks": 88,
+      "ci95_track_bootstrap": {
+        "bilstm_ade": [
+          7.791,
+          12.424
+        ],
+        "constant_velocity_ade": [
+          7.571,
+          12.366
+        ],
+        "ade_difference": [
+          -0.317,
+          0.512
+        ],
+        "bilstm_fde": [
+          16.511,
+          25.939
+        ],
+        "constant_velocity_fde": [
+          16.466,
+          26.246
+        ],
+        "fde_difference": [
+          -1.101,
+          0.637
+        ]
+      }
+    },
+    "final_val": {
+      "windows": 703,
+      "bilstm": {
+        "ade": 5.7907,
+        "fde": 11.3796
+      },
+      "constant_velocity": {
+        "ade": 8.1638,
+        "fde": 18.0005
+      }
+    }
+  }
+}

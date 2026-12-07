@@ -1,0 +1,16 @@
+# Real-Time Ambulance Clearance System — runtime dependencies
+# Tested with Python 3.11 on Windows 11 + CUDA 12.1 (RTX 4050).
+#
+# 1) Install PyTorch FIRST, matching your hardware (https://pytorch.org):
+#      GPU (CUDA 12.1): pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+#      CPU only      : pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+# 2) Then: pip install -r requirements.txt
+
+ultralytics==8.4.24
+deep-sort-realtime==1.3.2
+opencv-python==4.13.0.92
+streamlit==1.55.0
+numpy>=1.26,<2.4
+pandas==2.3.3
+matplotlib==3.10.8
+pyyaml==6.0.3

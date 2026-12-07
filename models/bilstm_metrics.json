@@ -1,0 +1,141 @@
+{
+  "units": "reference pixels (longest image side = 1280 px)",
+  "observed_s": 0.8,
+  "horizon_s": 1.0,
+  "excluded_videos": [
+    "ambulance_demo.mp4"
+  ],
+  "cross_validation": {
+    "per_video": {
+      "traffic1.mp4": {
+        "windows": 1202,
+        "bilstm": {
+          "ade": 5.2216,
+          "fde": 9.4511
+        },
+        "constant_velocity": {
+          "ade": 5.3453,
+          "fde": 9.8595
+        },
+        "tracks": 17
+      },
+      "traffic2.mp4": {
+        "windows": 1422,
+        "bilstm": {
+          "ade": 8.7151,
+          "fde": 18.4814
+        },
+        "constant_velocity": {
+          "ade": 11.9521,
+          "fde": 28.2346
+        },
+        "tracks": 32
+      },
+      "traffic3.mp4": {
+        "windows": 1653,
+        "bilstm": {
+          "ade": 11.4482,
+          "fde": 23.7314
+        },
+        "constant_velocity": {
+          "ade": 10.674,
+          "fde": 22.2338
+        },
+        "tracks": 28
+      },
+      "traffic4.mp4": {
+        "windows": 7,
+        "bilstm": {
+          "ade": 29.4452,
+          "fde": 64.8905
+        },
+        "constant_velocity": {
+          "ade": 34.6195,
+          "fde": 72.8686
+        },
+        "tracks": 1
+      },
+      "traffic5.mp4": {
+        "windows": 1,
+        "bilstm": {
+          "ade": 189.0059,
+          "fde": 417.3967
+        },
+        "constant_velocity": {
+          "ade": 109.9728,
+          "fde": 249.1003
+        },
+        "tracks": 1
+      },
+      "traffic6.mp4": {
+        "windows": 253,
+        "bilstm": {
+          "ade": 4.9627,
+          "fde": 9.9922
+        },
+        "constant_velocity": {
+          "ade": 5.9572,
+          "fde": 12.6868
+        },
+        "tracks": 9
+      }
+    },
+    "pooled": {
+      "windows": 4538,
+      "bilstm": {
+        "ade": 8.6478,
+        "fde": 17.6881
+      },
+      "constant_velocity": {
+        "ade": 9.4589,
+        "fde": 20.4324
+      },
+      "tracks": 88,
+      "ci95_track_bootstrap": {
+        "bilstm_ade": [
+          6.97,
+          11.33
+        ],
+        "constant_velocity_ade": [
+          7.571,
+          12.366
+        ],
+        "ade_difference": [
+          -1.554,
+          -0.21
+        ],
+        "bilstm_fde": [
+          14.323,
+          22.925
+        ],
+        "constant_velocity_fde": [
+          16.466,
+          26.246
+        ],
+        "fde_difference": [
+          -4.809,
+          -1.152
+        ]
+      }
+    }
+  },
+  "final_model": {
+    "best_epoch": 6,
+    "epochs_run": 26,
+    "tracks": {
+      "train": 75,
+      "val": 13
+    },
+    "val": {
+      "windows": 703,
+      "bilstm": {
+        "ade": 6.4206,
+        "fde": 13.3606
+      },
+      "constant_velocity": {
+        "ade": 8.1638,
+        "fde": 18.0005
+      }
+    }
+  }
+}

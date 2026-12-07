@@ -1,0 +1,94 @@
+{
+  "amb_conf": 0.6,
+  "amb_min_hit_fraction": 0.333,
+  "vote_window_s": 0.6,
+  "heldout_confidence": {
+    "images": 60,
+    "percentiles_10_25_50": [
+      0.39,
+      0.666,
+      0.759
+    ],
+    "fraction_ge_amb_conf": 0.817
+  },
+  "videos": {
+    "traffic1.mp4": {
+      "frames": 376,
+      "ambulance_detections": 746,
+      "confidence_percentiles_50_90_99": [
+        0.168,
+        0.392,
+        0.69
+      ],
+      "fraction_ge_amb_conf": 0.029,
+      "frames_with_ambulance_no_gate": 51,
+      "frames_with_ambulance_gated": 17,
+      "pipeline_fps_mean": 10.8
+    },
+    "traffic2.mp4": {
+      "frames": 954,
+      "ambulance_detections": 1209,
+      "confidence_percentiles_50_90_99": [
+        0.211,
+        0.589,
+        0.785
+      ],
+      "fraction_ge_amb_conf": 0.091,
+      "frames_with_ambulance_no_gate": 234,
+      "frames_with_ambulance_gated": 148,
+      "pipeline_fps_mean": 15.5
+    },
+    "traffic3.mp4": {
+      "frames": 2858,
+      "ambulance_detections": 15423,
+      "confidence_percentiles_50_90_99": [
+        0.21,
+        0.541,
+        0.751
+      ],
+      "fraction_ge_amb_conf": 0.07,
+      "frames_with_ambulance_no_gate": 1904,
+      "frames_with_ambulance_gated": 962,
+      "pipeline_fps_mean": 17.5
+    },
+    "traffic4.mp4": {
+      "frames": 721,
+      "ambulance_detections": 835,
+      "confidence_percentiles_50_90_99": [
+        0.183,
+        0.494,
+        0.729
+      ],
+      "fraction_ge_amb_conf": 0.055,
+      "frames_with_ambulance_no_gate": 128,
+      "frames_with_ambulance_gated": 51,
+      "pipeline_fps_mean": 39.1
+    },
+    "traffic5.mp4": {
+      "frames": 913,
+      "ambulance_detections": 652,
+      "confidence_percentiles_50_90_99": [
+        0.276,
+        0.6,
+        0.767
+      ],
+      "fraction_ge_amb_conf": 0.1,
+      "frames_with_ambulance_no_gate": 176,
+      "frames_with_ambulance_gated": 54,
+      "pipeline_fps_mean": 42.8
+    },
+    "traffic6.mp4": {
+      "frames": 625,
+      "ambulance_detections": 1245,
+      "confidence_percentiles_50_90_99": [
+        0.179,
+        0.436,
+        0.683
+      ],
+      "fraction_ge_amb_conf": 0.036,
+      "frames_with_ambulance_no_gate": 149,
+      "frames_with_ambulance_gated": 24,
+      "pipeline_fps_mean": 23.8
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "weights": "best.pt",
+  "valid": {
+    "mAP50": 0.9377,
+    "mAP50-95": 0.8032,
+    "precision": 0.9111,
+    "recall": 0.9095,
+    "per_class": {
+      "bus": {
+        "precision": 0.9344,
+        "recall": 0.9375,
+        "mAP50": 0.9598,
+        "mAP50-95": 0.8394
+      },
+      "car": {
+        "precision": 0.9461,
+        "recall": 0.9547,
+        "mAP50": 0.9858,
+        "mAP50-95": 0.8465
+      },
+      "truck": {
+        "precision": 0.8819,
+        "recall": 0.9138,
+        "mAP50": 0.9511,
+        "mAP50-95": 0.8465
+      },
+      "van": {
+        "precision": 0.9616,
+        "recall": 0.9891,
+        "mAP50": 0.9929,
+        "mAP50-95": 0.9239
+      },
+      "ambulance": {
+        "precision": 0.8314,
+        "recall": 0.7527,
+        "mAP50": 0.7989,
+        "mAP50-95": 0.5596
+      }
+    },
+    "note": "frame-level split: validation sequences also occur in training, so these numbers are optimistic"
+  },
+  "ambulance_heldout": {
+    "mAP50": 0.7371,
+    "mAP50-95": 0.4976,
+    "precision": 0.8083,
+    "recall": 0.7215,
+    "per_class": {
+      "ambulance": {
+        "precision": 0.8083,
+        "recall": 0.7215,
+        "mAP50": 0.7371,
+        "mAP50-95": 0.4976
+      }
+    },
+    "images": 60,
+    "near_duplicates_removed": 17,
+    "note": "ambulance dataset test split (never merged into training), minus near-duplicates of training images"
+  }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (download from Roboflow — see README)
+UA-DETRAC-DATASET.yolov8/
+ambulance-dataset.yolov8/
+*.cache
+
+# Videos (large; not redistributable)
+data/*.mp4
+data/*.avi
+data/*.mov
+data/*.mkv
+
+# Base weights are auto-downloaded by ultralytics
+/yolov8n.pt
+/yolo26n.pt
+
+# Training / evaluation run artefacts (the final weights are in models/)
+runs/
+models/eval/
+models/yolo_train/weights/
+models/yolo_train/train_batch*.jpg
+.ruff_cache/
