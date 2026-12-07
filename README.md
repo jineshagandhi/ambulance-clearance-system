@@ -236,16 +236,6 @@ All settings live in [`config.py`](config.py). The detector's training log is in
 
 > **Licence note:** Ultralytics is AGPL-3.0. This repo's own code is MIT-licensed, but anyone distributing a product built on it must also meet the AGPL terms of Ultralytics.
 
-## Team
-
-Group project, B.Tech CSE (AI & DS), 2026.
-
-<!-- TODO before publishing: replace with real names, GitHub handles and contributions -->
-| Member | Contribution |
-|---|---|
-| Jinesha Gandhi ([@jineshagandhi](https://github.com/jineshagandhi)) | _your part_ |
-| _Teammate_ | _their part_ |
-
 ## License
 
 [MIT](LICENSE) © 2026 Jinesha Gandhi and contributors
